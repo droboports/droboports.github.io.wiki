@@ -570,6 +570,8 @@ The current status of the Drobo. The current values have been observed from a Dr
 | 33344 | 0x8240 | Data protection in progress. See `mRelayoutCount` for more information. |
 | 98304 | 0x18000 | Unknown. Dashboard indicates Drobo is OK. |
 | 98310 | 0x18006 | Drobo over red threshold (no empty slots?). See `mSlotsExp/nX/mStatus` for more information. |
+| 98880 | 0x18240 | Data protection in progress. You may continue accessing your data, but please do not remove any drives with blinking yellow/green lights. (yellow triangle icon); Drive redundancy in critical state with no extra drives due to a failed or removed drive. Do not remove any drive. (red stop sign) |
+
 
 ## mRelayoutCount
 
