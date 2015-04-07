@@ -42,8 +42,8 @@ Output of `gcc --target-help`:
 cd ~/xtools/toolchain
 mkdir 5n
 cd 5n
-wget -O arm7-tools.gz https://copy.com/nBZXoz3NdvFX%2FDroboAppsDS%2Farm7-tools.gz?download=1
-tar zxf arm7-tools.gz
+wget -O arm7-tools.tgz https://copy.com/nBZXoz3NdvFX%2FDroboAppsDS%2Farm7-tools.gz?download=1
+tar zxf arm7-tools.tgz
 ```
 
 ## Drobo5N (alternative)
