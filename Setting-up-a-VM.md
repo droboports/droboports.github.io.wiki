@@ -2,7 +2,7 @@ The easiest way to port apps to the DroboFS or Drobo5N is to have a virtual mach
 
 For this tutorial, we will use [VirtualBox](http://www.virtualbox.org/). Any other virtualization software can be used just as well.
 
-The operating system chosen for the VM is Ubuntu 14.04.1 LTS 32-bit. In principle, any version of Linux can be used, since the cross compiling toolchain provides everything needed for compiling, and missing libraries will have to be compiled as needed. The choice of 32-bit is recommended over a 64-bit VM since, as the DroboFS and Drobo5N are 32-bit machines, keeping the same architecture does avoid some weird edge cases.
+The operating system chosen for the VM is Ubuntu 14.04.2 LTS 32-bit. The choice of 32-bit is necessary for the official toolchains to work.
 
 ## Creating the VM
 
