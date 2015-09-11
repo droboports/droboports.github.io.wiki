@@ -1,6 +1,6 @@
 ## Basic services
 
-* Apache (2.4.x) http://httpd.apache.org/
+* ~~Apache (2.4.x) http://httpd.apache.org/~~ https://github.com/droboports/apache2
 * OpenVPN with web ui http://sourceforge.net/projects/openvpn-web-gui/
 * Rsync with web ui http://sourceforge.net/projects/backupmon/
 * Freelan http://www.freelan.org/ Hamachi-like VPN server
@@ -8,12 +8,12 @@
 ## File upload/download
 
 * PyLoad http://pyload.org/ Download manager, geared towards file hosting websites, requires Python
-* OwnCloud http://owncloud.org/ Kind of the same idea of the Transporter
+* ~~OwnCloud http://owncloud.org/ Kind of the same idea of the Transporter~~ https://github.com/droboports/owncloud
 
 ## LAMP apps
 
 * Gallery3 http://galleryproject.org/ Picture gallery PHP+MySQL
-* Wordpress http://wordpress.org/ Blogging platform PHP+MySQL
+* ~~Wordpress http://wordpress.org/ Blogging platform PHP+MySQL~~ https://github.com/droboports/worpress
 * Moodle https://moodle.org/ Course Management System PHP+MySQL
 * Magento http://www.magentocommerce.com/ eCommerce solution PHP+MySQL
 * Mediawiki http://www.mediawiki.org/wiki/MediaWiki Wikipedia's backend
@@ -58,8 +58,8 @@ Given the resilient nature of the Drobos, I can't think of a better device to st
 
 ## For developpers
 
-* Git + web interface http://stackoverflow.com/questions/438163/web-interface-for-git-repositories
-* SVN + web interface http://stackoverflow.com/questions/137540/what-is-the-best-web-based-subversion-client
+* ~~Git~~ (https://github.com/droboports/git) + web interface http://stackoverflow.com/questions/438163/web-interface-for-git-repositories
+* ~~SVN~~ (https://github.com/droboports/svn) + web interface http://stackoverflow.com/questions/137540/what-is-the-best-web-based-subversion-client
 * Mercurial + web interface http://mercurial.selenic.com/wiki/PublishingRepositories
 * Bazzar + web interface http://wiki.bazaar.canonical.com/WebInterfaces
 * Bugzilla http://www.bugzilla.org/
@@ -67,7 +67,7 @@ Given the resilient nature of the Drobos, I can't think of a better device to st
 * Hudson http://hudson-ci.org/ 
 * Jenkins http://jenkins-ci.org/
 * NodeJS http://nodejs.org/
-* MongoDB http://mongopi.wordpress.com/
+* ~~MongoDB http://mongopi.wordpress.com/~~ https://github.com/droboports/mongodb3
 
 ## Linux services
 
