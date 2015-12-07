@@ -1,3 +1,5 @@
+**Tip: Instead of a full VM it is possible to cross-compile software for the Drobo using a Docker container. There are several versions of the container, including the [basic compiler toolchain](https://hub.docker.com/r/droboports/compiler/), a [python cross-compiler](https://hub.docker.com/r/droboports/python-compiler/), or a [golang cross-compiler](https://hub.docker.com/r/droboports/go-compiler/).**
+
 The easiest way to port apps to the DroboFS or Drobo5N is to have a virtual machine configured just for the purpose of cross-compiling. This avoids messing up the configuration of your own machine, and prevents undesired upgrades (which could break dependencies).
 
 For this tutorial, we will use [VirtualBox](http://www.virtualbox.org/). Any other virtualization software can be used just as well.
@@ -5,6 +7,8 @@ For this tutorial, we will use [VirtualBox](http://www.virtualbox.org/). Any oth
 The operating system chosen for the VM is Ubuntu 14.04.2 LTS 32-bit. The choice of 32-bit is necessary for the official toolchains to work.
 
 ## Creating the VM
+
+**Tip: There is an official VirtualBox appliance available for cross-compiling. You can download the official ready-to-use VM [here](ftp://updates.drobo.com/droboapps/development/Drobo.ova) (866 MB) and skip the rest of these steps.**
 
 **Tip: DroboSpace forum user jasch has been kind enough to create and host a VMWare version of the VM created using this tutorial. You can download the ready-to-use VM [here](http://www.dogzipp.com/files/CrossCompileVM.zip) (625 MB).**
 
