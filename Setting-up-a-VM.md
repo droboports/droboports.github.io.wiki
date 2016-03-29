@@ -8,7 +8,7 @@ The operating system chosen for the VM is Ubuntu 14.04.2 LTS 32-bit. The choice 
 
 ## Creating the VM
 
-**Tip: There is an official VirtualBox appliance available for cross-compiling. You can download the official ready-to-use VM [here](ftp://updates.drobo.com/droboapps/development/Drobo.ova) (866 MB) and skip the rest of these steps.**
+**Tip: There is an official VirtualBox appliance available for cross-compiling. You can download the official ready-to-use VM [here](ftp://updates.drobo.com/droboapps/development/Drobo.ova) (866 MB) and skip the rest of these steps. Username is `drobo`, password is `drobo`.**
 
 The amount of resources given to the VM depends on your goal. The following recommendations aim to arebe minimal, and may not accomodate the compilation of very large applications.
 
